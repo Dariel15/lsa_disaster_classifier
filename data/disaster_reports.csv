@@ -1,0 +1,355 @@
+description,category
+may sunog sa likod ng bahay,fire
+baha na sa kalsada malapit sa palengke,flood
+malakas ang lindol kaninang umaga,earthquake
+gumuguho ang lupa sa gilid ng bundok,landslide
+may aksidente sa highway malapit sa barangay hall,vehicular_accident
+nasunog ang tindahan,fire
+umapaw ang ilog,flood
+nawalan ng kuryente pagkatapos ng lindol,earthquake
+may sunog sa eskinita malapit sa paaralan,fire
+may bitak sa lupa sa zone 3,landslide
+may sunog sa gusali,fire
+may apoy sa bahay,fire
+nasunog ang palengke,fire
+may sunog sa eskinita,fire
+may sunog sa tindahan,fire
+may sunog sa bahay,fire
+may sunog sa gusali,fire
+may sunog sa palengke,fire
+may sunog sa eskinita,fire
+may sunog sa tindahan,fire
+bumaha sa kalsada,flood
+umapaw ang ilog,flood
+may baha sa bahay,flood
+bumaha sa barangay,flood
+may tubig sa kalsada,flood
+umapaw ang ilog,flood
+may baha sa loob ng bahay,flood
+bumaha sa palengke,flood
+may tubig sa bahay,flood
+umapaw ang ilog,flood
+lumindol sa gabi,earthquake
+may lindol kanina,earthquake
+nagkalindol sa lugar,earthquake
+may lindol sa umaga,earthquake
+nagkalindol sa gabi,earthquake
+may lindol sa lugar,earthquake
+nagkalindol sa umaga,earthquake
+may lindol sa gabi,earthquake
+nagkalindol sa lugar,earthquake
+may lindol sa umaga,earthquake
+gumuho ang lupa,landslide
+may bitak sa lupa,landslide
+nagkaroon ng landslide,landslide
+gumuho ang lupa sa bundok,landslide
+may bitak sa lupa sa zone,landslide
+nagkaroon ng landslide sa bundok,landslide
+gumuho ang lupa sa highway,landslide
+may bitak sa lupa sa bundok,landslide
+nagkaroon ng landslide sa zone,landslide
+gumuho ang lupa sa lugar,landslide
+may aksidente sa kalsada,vehicular_accident
+may banggaan ng sasakyan,vehicular_accident
+may aksidente sa highway,vehicular_accident
+may nasaktan sa aksidente,vehicular_accident
+may aksidente sa barangay,vehicular_accident
+may banggaan sa kalsada,vehicular_accident
+may aksidente sa lugar,vehicular_accident
+may nasaktan sa banggaan,vehicular_accident
+may aksidente sa highway,vehicular_accident
+may banggaan sa barangay,vehicular_accident
+may sinaksak sa kalsada,stabbing
+may nasaksak sa barangay,stabbing
+may aksidente sa motor,vehicular_accident
+may nasaktan sa motor,vehicular_accident
+may banggaan sa motor,vehicular_accident
+may aksidente sa bisikleta,vehicular_accident
+may nasaktan sa bisikleta,vehicular_accident
+may banggaan sa bisikleta,vehicular_accident
+may aksidente sa truck,vehicular_accident
+may nasaktan sa truck,vehicular_accident
+may banggaan sa truck,vehicular_accident
+may aksidente sa bus,vehicular_accident
+may nasaktan sa bus,vehicular_accident
+may banggaan sa bus,vehicular_accident
+may aksidente sa jeep,vehicular_accident
+may nasaktan sa jeep,vehicular_accident
+may banggaan sa jeep,vehicular_accident
+may aksidente sa taxi,vehicular_accident
+may nasaktan sa taxi,vehicular_accident
+may banggaan sa taxi,vehicular_accident
+may sinaksak sa eskinita,stabbing
+may nasaksak sa palengke,stabbing
+may sinaksak sa bahay,stabbing
+may nasaksak sa tindahan,stabbing
+may sinaksak sa gusali,stabbing
+may nasaksak sa kalsada,stabbing
+may sinaksak sa barangay,stabbing
+may nasaksak sa eskinita,stabbing
+may sinaksak sa palengke,stabbing
+may sinaksak sa bahay,stabbing
+may nasaksak sa tindahan,stabbing
+may sinaksak sa gusali,stabbing
+may sinaksak sa kalsada,stabbing
+may sinaksak sa barangay,stabbing
+may nahulog sa hagdan,fall
+may nasaktan sa pagkahulog,fall
+may nahulog sa bubong,fall
+may nasaktan sa pagkahulog sa hagdan,fall
+may nahulog sa mataas na lugar,fall
+may nasaktan sa pagkahulog sa bubong,fall
+may nahulog sa building,fall
+may nasaktan sa pagkahulog sa building,fall
+may nahulog sa mataas na gusali,fall
+may nasaktan sa pagkahulog sa gusali,fall
+may nahulog sa mataas na lugar,fall
+may nasaktan sa pagkahulog sa mataas na lugar,fall
+may nalunod sa ilog,drowning
+may nasaktan sa pagkalunod,drowning
+may nalunod sa dagat,drowning
+may nasaktan sa pagkalunod sa ilog,drowning
+may nalunod sa swimming pool,drowning
+may nasaktan sa pagkalunod sa dagat,drowning
+may nalunod sa lawa,drowning
+may nasaktan sa pagkalunod sa lawa,drowning
+may nalunod sa dagat,drowning
+may nasaktan sa pagkalunod sa swimming pool,drowning
+may nalunod sa ilog,drowning
+may nasaktan sa pagkalunod sa lawa,drowning
+May sumabog na LPG sa bahay,explosion
+May pagsabog sa pabrika,explosion
+May sumabog na transformer,explosion
+May sumabog na gas tank sa kusina,explosion
+May malakas na pagsabog sa planta,explosion
+May sumabog na bomba sa plaza,explosion
+May sumabog na fireworks sa event,explosion
+May sumabog na chemical sa laboratory,explosion
+May pagsabog sa gasolinahan,explosion
+May sumabog na tangke ng gas,explosion
+May pagsabog sa apartment,explosion
+May sumabog na drum ng kemikal,explosion
+May sumabog na generator,explosion
+May pagsabog sa warehouse,explosion
+May sumabog na pressure cooker,explosion
+May sumabog na boiler sa pabrika,explosion
+May barilan sa kalsada,shooting
+May binaril sa palengke,shooting
+May putok ng baril sa barangay,shooting
+May putukan sa eskinita,shooting
+May nabaril sa tindahan,shooting
+May putukan sa plaza,shooting
+May barilan sa highway,shooting
+May putukan sa labas ng paaralan,shooting
+May barilan sa loob ng jeep,shooting
+May putukan sa basketball court,shooting
+May nabaril sa bahay,shooting
+May barilan sa palengke,shooting
+May putukan sa kalsada,shooting
+May barilan sa barangay hall,shooting
+May nabaril sa plaza,shooting
+May nanakawan sa tindahan,robbery
+May holdapan sa bangko,robbery
+May snatching sa kalsada,robbery
+May hinoldap sa jeep,robbery
+May ninakawan sa palengke,robbery
+May nanakawan sa bahay,robbery
+May holdapan sa grocery,robbery
+May snatching sa plaza,robbery
+May hinoldap sa tricycle,robbery
+May ninakawan sa opisina,robbery
+May nanakawan sa eskinita,robbery
+May holdapan sa restaurant,robbery
+May snatching sa bus,robbery
+May hinoldap sa taxi,robbery
+May ninakawan sa paaralan,robbery
+May paparating na bagyo,typhoon
+Malakas ang hangin at ulan dahil sa bagyo,typhoon
+Binaha dahil sa bagyo,typhoon
+May ipo-ipo sa bukid,tornado
+Sinira ng ipo-ipo ang mga bahay,tornado
+May inatake sa puso,medical_emergency
+May nahimatay sa kalsada,medical_emergency
+May na-stroke sa opisina,medical_emergency
+May inatake sa puso sa bahay,medical_emergency
+May nahimatay sa palengke,medical_emergency
+May na-stroke sa tindahan,medical_emergency
+May inatake sa puso sa opisina,medical_emergency
+May nahimatay sa bahay,medical_emergency
+May na-stroke sa kalsada,medical_emergency
+May inatake sa puso sa tindahan,medical_emergency
+May nahimatay sa gusali,medical_emergency
+May na-stroke sa palengke,medical_emergency
+May inatake sa puso sa gusali,medical_emergency
+May nahimatay sa tindahan,medical_emergency
+May na-stroke sa bahay,medical_emergency
+Gumuho ang gusali,collapsed_structure
+Bumagsak ang tulay,collapsed_structure
+Gumuho ang gusali sa barangay,collapsed_structure
+Bumagsak ang tulay sa highway,collapsed_structure
+Gumuho ang gusali sa palengke,collapsed_structure
+Bumagsak ang tulay sa kalsada,collapsed_structure
+Gumuho ang gusali sa tindahan,collapsed_structure
+Bumagsak ang tulay sa barangay,collapsed_structure
+Gumuho ang gusali sa bahay,collapsed_structure
+Bumagsak ang tulay sa palengke,collapsed_structure
+Gumuho ang gusali sa highway,collapsed_structure
+Bumagsak ang tulay sa tindahan,collapsed_structure
+Gumuho ang gusali sa kalsada,collapsed_structure
+Bumagsak ang tulay sa bahay,collapsed_structure
+Nawalan ng kuryente sa barangay,power_outage
+May brownout sa buong bayan,power_outage
+Nawalan ng kuryente sa bahay,power_outage
+May brownout sa barangay,power_outage
+Nawalan ng kuryente sa tindahan,power_outage
+May brownout sa bahay,power_outage
+Nawalan ng kuryente sa palengke,power_outage
+May brownout sa tindahan,power_outage
+Nawalan ng kuryente sa gusali,power_outage
+May brownout sa palengke,power_outage
+Nawalan ng kuryente sa highway,power_outage
+May brownout sa gusali,power_outage
+Nawalan ng kuryente sa kalsada,power_outage
+May brownout sa highway,power_outage
+Nawalan ng kuryente sa buong bayan,power_outage
+May brownout sa kalsada,power_outage
+May nakuryente sa bahay,electricity_accident
+May nasugatan dahil sa live wire,electricity_accident
+May sumabog na transformer,electricity_accident
+May nasunog na poste ng kuryente,electricity_accident
+May kuryente sa baha,electricity_accident
+May nasaktan sa linya ng kuryente,electricity_accident
+May nalaglag na live wire sa kalsada,electricity_accident
+May nasunog na electric meter,electricity_accident
+May nagliyab na kable ng kuryente,electricity_accident
+May nasunog na electrical box,electricity_accident
+May nasunog na saksakan,electricity_accident
+May nasunog na extension cord,electricity_accident
+May nasunog na electric fan,electricity_accident
+May nasunog na appliances dahil sa kuryente,electricity_accident
+May sumiklab na fuse box,electricity_accident
+May nasunog na circuit breaker,electricity_accident
+May nasaktan sa transformer,electricity_accident
+May nasunog na linya ng kuryente,electricity_accident
+May nasunog na poste sa barangay,electricity_accident
+May nasunog na kuryente sa palengke,electricity_accident
+Pumutok ang gulong,vehicular_accident
+Pumutok ang transformer,electricity_accident
+Pumutok ang baril,shooting
+Pumutok ang LPG,explosion
+Pumutok ang fuse box,electricity_accident
+Pumutok ang fireworks,explosion
+Pumutok ang pressure cooker,explosion
+Pumutok ang circuit breaker,electricity_accident
+Pumutok ang drum ng kemikal,explosion
+Pumutok ang electric fan,electricity_accident
+Nagbarilan sa kalsada,shooting
+Nagbarilan sa barangay,shooting
+Nagbarilan sa palengke,shooting
+Nagbarilan sa plaza,shooting
+Nagbarilan sa eskinita,shooting
+Nagbarilan sa highway,shooting
+Nagbarilan sa loob ng jeep,shooting
+Nagbarilan sa basketball court,shooting
+Nagbarilan sa paaralan,shooting
+Nagbarilan sa tindahan,shooting
+Nagsaksakan sa kalsada,stabbing
+Nagsaksakan sa barangay,stabbing
+Nagsaksakan sa palengke,stabbing
+Nagsaksakan sa plaza,stabbing
+Nagsaksakan sa eskinita,stabbing
+Nagsaksakan sa highway,stabbing
+Nagsaksakan sa loob ng jeep,stabbing
+Nagsaksakan sa basketball court,stabbing
+Nagsaksakan sa paaralan,stabbing
+Nagsaksakan sa tindahan,stabbing
+May nagsaksak sa kalsada,stabbing
+May nagsaksak sa barangay,stabbing
+May nagsaksak sa palengke,stabbing
+May nagsaksak sa plaza,stabbing
+May nagsaksak sa eskinita,stabbing
+May nagsaksak sa highway,stabbing
+May nagsaksak sa loob ng jeep,stabbing
+May nagsaksak sa basketball court,stabbing
+May nagsaksak sa paaralan,stabbing
+May nagsaksak sa tindahan,stabbing
+may sunog sa apartment building,fire
+may sunog sa commercial building,fire
+may sunog sa residential area,fire
+may sunog sa industrial area,fire
+may sunog sa office building,fire
+may sunog sa mall,fire
+may sunog sa hospital,fire
+may sunog sa school,fire
+may sunog sa church,fire
+may sunog sa warehouse,fire
+may sunog sa factory,fire
+may sunog sa hotel,fire
+may sunog sa restaurant,fire
+may sunog sa gas station,fire
+may sunog sa parking lot,fire
+may sunog sa market,fire
+may sunog sa bank,fire
+may sunog sa library,fire
+may sunog sa gym,fire
+may sunog sa cinema,fire
+may sunog sa gabi,fire
+may sunog sa umaga,fire
+may sunog sa hapon,fire
+may sunog sa madaling araw,fire
+may sunog sa weekend,fire
+may sunog sa weekday,fire
+may sunog sa holiday,fire
+may sunog sa rush hour,fire
+may sunog sa midnight,fire
+may sunog sa lunch time,fire
+malakas na sunog,fire
+maliit na sunog,fire
+malaking sunog,fire
+maliit na apoy,fire
+malakas na apoy,fire
+malaking apoy,fire
+maliit na sunog sa bahay,fire
+malakas na sunog sa gusali,fire
+malaking sunog sa palengke,fire
+maliit na sunog sa tindahan,fire
+may sunog at baha,fire
+may lindol at landslide,earthquake
+may aksidente at sunog,vehicular_accident
+may sunog at explosion,fire
+may baha at landslide,flood
+may lindol at baha,earthquake
+may sunog at electricity_accident,fire
+may baha at power_outage,flood
+may lindol at collapsed_structure,earthquake
+may sunog at medical_emergency,fire
+may sunog sa gabi at maraming tao,fire
+may lindol sa umaga at gumuho ang gusali,earthquake
+may baha sa gabi at maraming nasaktan,flood
+may aksidente sa highway at may sunog,vehicular_accident
+may sunog sa mall at maraming tao,fire
+may lindol sa office at may nasaktan,earthquake
+may baha sa bahay at may nalunod,flood
+may explosion sa factory at maraming nasaktan,explosion
+may shooting sa plaza at may nabaril,shooting
+may robbery sa bank at may hostage,robbery
+may sunog sa baha,fire
+may baha sa bagyo,flood
+may lindol sa bagyo,earthquake
+may landslide sa ulan,landslide
+may aksidente sa baha,vehicular_accident
+may sunog sa brownout,fire
+may baha sa flash flood,flash_flood
+may lindol sa aftershock,aftershock
+may explosion sa kuryente,electricity_accident
+may shooting sa gabi,shooting
+may sunog sa QC,fire
+may baha sa Makati,flood
+may lindol sa Manila,earthquake
+may aksidente sa EDSA,vehicular_accident
+may sunog sa BGC,fire
+may baha sa Marikina,flood
+may lindol sa Pasig,earthquake
+may aksidente sa C5,vehicular_accident
+may sunog sa Ortigas,fire
+may baha sa Taguig,flood

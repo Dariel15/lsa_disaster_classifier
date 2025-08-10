@@ -1,0 +1,101 @@
+rank,name,contact,categories,swam_score,eftt_minutes
+1,Ariel Delgado,ariel@email.com,"Medical Volunteers, Evacuation & Shelter Support",0.58,81.8
+2,Claudia Fuentes,claudia@email.com,"Medical Volunteers, Relief Operations Volunteers",0.58,81.8
+3,Daniela Montoya,daniela@email.com,"Search and Rescue (SAR) Volunteers, Evacuation & Shelter Support",0.58,81.8
+4,Edgar Ponce,edgar@email.com,"Medical Volunteers, Cleanup & Recovery Volunteers",0.58,81.8
+5,Esteban Villanueva,esteban@email.com,"Relief Operations Volunteers, Cleanup & Recovery Volunteers",0.58,81.8
+6,Fernanda Mendez,fernanda@email.com,"Medical Volunteers, Cleanup & Recovery Volunteers",0.58,81.8
+7,Fernando Romero,fernando@email.com,"Search and Rescue (SAR) Volunteers, Evacuation & Shelter Support",0.58,81.8
+8,Ines Ortega,ines@email.com,"Medical Volunteers, Evacuation & Shelter Support",0.58,81.8
+9,Javier Flores,javier@email.com,"Search and Rescue (SAR) Volunteers, Cleanup & Recovery Volunteers",0.58,81.8
+10,Josefina Castillo,josefina@email.com,"Medical Volunteers, Relief Operations Volunteers",0.58,81.8
+11,Luisa Cabrera,luisa@email.com,"Medical Volunteers, Cleanup & Recovery Volunteers",0.58,81.8
+12,Natalia Santana,natalia@email.com,"Medical Volunteers, Evacuation & Shelter Support",0.58,81.8
+13,Nicolas Varela,nicolas@email.com,"Search and Rescue (SAR) Volunteers, Cleanup & Recovery Volunteers",0.58,81.8
+14,Alice Smith,alice@email.com,Medical Volunteers,0.44,81.8
+15,Bob Cruz,bob@email.com,Search and Rescue (SAR) Volunteers,0.44,81.8
+16,Frank Yu,frank@email.com,"Security & Safety Volunteers, Cleanup & Recovery Volunteers",0.44,81.8
+17,Isabel Garcia,isabel@email.com,Medical Volunteers,0.44,81.8
+18,Juan Santos,juan@email.com,Search and Rescue (SAR) Volunteers,0.44,81.8
+19,Maria Lopez,maria@email.com,Relief Operations Volunteers,0.44,81.8
+20,Pedro Martinez,pedro@email.com,Evacuation & Shelter Support,0.44,81.8
+21,Carlos Fernandez,carlos@email.com,Cleanup & Recovery Volunteers,0.44,81.8
+22,Sofia Mendoza,sofia@email.com,"Security & Safety Volunteers, Cleanup & Recovery Volunteers",0.44,81.8
+23,Aaron Reyes,aaron@email.com,Medical Volunteers,0.44,81.8
+24,Abigail Cruz,abigail@email.com,Search and Rescue (SAR) Volunteers,0.44,81.8
+25,Alejandro Dominguez,alejandro@email.com,Relief Operations Volunteers,0.44,81.8
+26,Alexis Ortega,alexis@email.com,"Security & Safety Volunteers, Cleanup & Recovery Volunteers",0.44,81.8
+27,Alfredo Chavez,alfredo@email.com,Cleanup & Recovery Volunteers,0.44,81.8
+28,Alma Vega,alma@email.com,Evacuation & Shelter Support,0.44,81.8
+29,Angel Silva,angel@email.com,Medical Volunteers,0.44,81.8
+30,Antonio Castillo,antonio@email.com,Cleanup & Recovery Volunteers,0.44,81.8
+31,Armando Herrera,armando@email.com,Search and Rescue (SAR) Volunteers,0.44,81.8
+32,Arturo Guzman,arturo@email.com,"Security & Safety Volunteers, Cleanup & Recovery Volunteers",0.44,81.8
+33,Beatriz Pineda,beatriz@email.com,Relief Operations Volunteers,0.44,81.8
+34,Bianca Salazar,bianca@email.com,Medical Volunteers,0.44,81.8
+35,Brenda Valdez,brenda@email.com,Evacuation & Shelter Support,0.44,81.8
+36,Cesar Espinoza,cesar@email.com,Search and Rescue (SAR) Volunteers,0.44,81.8
+37,Cristian Marquez,cristian@email.com,Cleanup & Recovery Volunteers,0.44,81.8
+38,Daniel Molina,daniel@email.com,Medical Volunteers,0.44,81.8
+39,Dolores Ochoa,dolores@email.com,Relief Operations Volunteers,0.44,81.8
+40,Eduardo Quintana,eduardo@email.com,Search and Rescue (SAR) Volunteers,0.44,81.8
+41,Elena Rocha,elena@email.com,Evacuation & Shelter Support,0.44,81.8
+42,Elias Rosales,elias@email.com,"Security & Safety Volunteers, Cleanup & Recovery Volunteers",0.44,81.8
+43,Elisa Santana,elisa@email.com,Relief Operations Volunteers,0.44,81.8
+44,Eliza Tapia,eliza@email.com,Medical Volunteers,0.44,81.8
+45,Emilio Varela,emilio@email.com,Search and Rescue (SAR) Volunteers,0.44,81.8
+46,Enrique Zamora,enrique@email.com,Evacuation & Shelter Support,0.44,81.8
+47,Estela Aguilar,estela@email.com,Medical Volunteers,0.44,81.8
+48,Eva Contreras,eva@email.com,Search and Rescue (SAR) Volunteers,0.44,81.8
+49,Felipe Guerra,felipe@email.com,Relief Operations Volunteers,0.44,81.8
+50,Gabriel Bautista,gabriel@email.com,Relief Operations Volunteers,0.44,81.8
+51,Gabriela Navarro,gabriela@email.com,Medical Volunteers,0.44,81.8
+52,Hector Dominguez,hector@email.com,Search and Rescue (SAR) Volunteers,0.44,81.8
+53,Irene Chavez,irene@email.com,"Security & Safety Volunteers, Cleanup & Recovery Volunteers",0.44,81.8
+54,Ivan Vega,ivan@email.com,Relief Operations Volunteers,0.44,81.8
+55,Joaquin Silva,joaquin@email.com,Medical Volunteers,0.44,81.8
+56,Jorge Moreno,jorge@email.com,Relief Operations Volunteers,0.44,81.8
+57,Julian Delgado,julian@email.com,Search and Rescue (SAR) Volunteers,0.44,81.8
+58,Karla Herrera,karla@email.com,Cleanup & Recovery Volunteers,0.44,81.8
+59,Laura Guzman,laura@email.com,Medical Volunteers,0.44,81.8
+60,Lorenzo Salazar,lorenzo@email.com,Relief Operations Volunteers,0.44,81.8
+61,Lorena Valdez,lorena@email.com,Evacuation & Shelter Support,0.44,81.8
+62,Luis Peralta,luis@email.com,Search and Rescue (SAR) Volunteers,0.44,81.8
+63,Marcela Fuentes,marcela@email.com,Relief Operations Volunteers,0.44,81.8
+64,Marco Marquez,marco@email.com,Medical Volunteers,0.44,81.8
+65,Marcos Molina,marcos@email.com,Search and Rescue (SAR) Volunteers,0.44,81.8
+66,Margarita Montoya,margarita@email.com,Cleanup & Recovery Volunteers,0.44,81.8
+67,Mario Nunez,mario@email.com,Relief Operations Volunteers,0.44,81.8
+68,Marta Ochoa,marta@email.com,Evacuation & Shelter Support,0.44,81.8
+69,Martina Ponce,martina@email.com,Medical Volunteers,0.44,81.8
+70,Mauricio Quintana,mauricio@email.com,"Security & Safety Volunteers, Cleanup & Recovery Volunteers",0.44,81.8
+71,Maximo Rocha,maximo@email.com,Search and Rescue (SAR) Volunteers,0.44,81.8
+72,Monica Rosales,monica@email.com,Relief Operations Volunteers,0.44,81.8
+73,Noemi Zamora,noemi@email.com,Relief Operations Volunteers,0.44,81.8
+74,Olivia Cortez,olivia@email.com,Medical Volunteers,0.44,81.8
+75,Pablo Aguilar,pablo@email.com,Search and Rescue (SAR) Volunteers,0.44,81.8
+76,Carla Reyes,carla@email.com,"Medical Volunteers, Relief Operations Volunteers",0.31,81.8
+77,Ella Santos,ella@email.com,"Medical Volunteers, Search and Rescue (SAR) Volunteers",0.31,81.8
+78,Grace Lim,grace@email.com,"Relief Operations Volunteers, Evacuation & Shelter Support",0.31,81.8
+79,Henry Tan,henry@email.com,"Search and Rescue (SAR) Volunteers, Cleanup & Recovery Volunteers",0.31,81.8
+80,Lucia Torres,lucia@email.com,"Medical Volunteers, Evacuation & Shelter Support",0.31,81.8
+81,Miguel Ramos,miguel@email.com,"Search and Rescue (SAR) Volunteers, Relief Operations Volunteers",0.31,81.8
+82,Adrian Bautista,adrian@email.com,"Medical Volunteers, Relief Operations Volunteers",0.31,81.8
+83,Alberto Rivera,alberto@email.com,"Medical Volunteers, Search and Rescue (SAR) Volunteers",0.31,81.8
+84,Andres Flores,andres@email.com,"Search and Rescue (SAR) Volunteers, Cleanup & Recovery Volunteers",0.31,81.8
+85,Angelina Moreno,angelina@email.com,"Relief Operations Volunteers, Evacuation & Shelter Support",0.31,81.8
+86,Camila Peralta,camila@email.com,"Relief Operations Volunteers, Cleanup & Recovery Volunteers",0.31,81.8
+87,David Lee,david@email.com,Security & Safety Volunteers,0.3,81.8
+88,Ana Rodriguez,ana@email.com,Security & Safety Volunteers,0.3,81.8
+89,Aileen Navarro,aileen@email.com,Security & Safety Volunteers,0.3,81.8
+90,Anita Rojas,anita@email.com,Security & Safety Volunteers,0.3,81.8
+91,Carmen Cabrera,carmen@email.com,Security & Safety Volunteers,0.3,81.8
+92,Diego Nunez,diego@email.com,Security & Safety Volunteers,0.3,81.8
+93,Ernesto Cortez,ernesto@email.com,Security & Safety Volunteers,0.3,81.8
+94,Federico Estrada,federico@email.com,Security & Safety Volunteers,0.3,81.8
+95,Guillermo Rivera,guillermo@email.com,Security & Safety Volunteers,0.3,81.8
+96,Jose Rojas,jose@email.com,Security & Safety Volunteers,0.3,81.8
+97,Leon Pineda,leon@email.com,Security & Safety Volunteers,0.3,81.8
+98,Manuel Espinoza,manuel@email.com,Security & Safety Volunteers,0.3,81.8
+99,Nelson Tapia,nelson@email.com,Security & Safety Volunteers,0.3,81.8
+100,Oscar Villanueva,oscar@email.com,Security & Safety Volunteers,0.3,81.8

@@ -1,0 +1,97 @@
+description,category
+there is a fire in the building,fire
+the house is on fire,fire
+fire broke out in the kitchen,fire
+smoke coming from the apartment,fire
+flames engulfed the warehouse,fire
+the flood water is rising,flood
+water overflowed the river,flood
+the street is flooded,flood
+flash flood in the area,flood
+water entered the house,flood
+strong earthquake hit the city,earthquake
+the ground is shaking,earthquake
+seismic activity detected,earthquake
+earthquake tremor felt,earthquake
+building shaking from earthquake,earthquake
+landslide on the mountain,landslide
+rocks falling from the cliff,landslide
+mudslide blocking the road,landslide
+soil erosion on the hillside,landslide
+ground giving way,landslide
+car accident on the highway,vehicular_accident
+vehicle collision on the road,vehicular_accident
+truck crashed into the building,vehicular_accident
+motorcycle accident on the street,vehicular_accident
+bus collision with another vehicle,vehicular_accident
+person stabbed in the alley,stabbing
+knife attack in the park,stabbing
+stabbing incident at the mall,stabbing
+victim stabbed with a weapon,stabbing
+assault with a knife,stabbing
+person fell from the stairs,fall
+someone fell from the roof,fall
+fall accident on the balcony,fall
+person injured from falling,fall
+fall from high place,fall
+drowning incident at the beach,drowning
+person drowned in the river,drowning
+swimming pool accident,drowning
+drowning in the lake,drowning
+water rescue needed,drowning
+explosion at the factory,explosion
+bomb exploded in the area,explosion
+fireworks accident,explosion
+chemical explosion,explosion
+gas explosion,explosion
+shooting incident in the street,shooting
+gunfire heard in the neighborhood,shooting
+person shot with a firearm,shooting
+armed robbery,robbery
+theft at the store,robbery
+burglary in the house,robbery
+robbery at the bank,robbery
+typhoon approaching the coast,typhoon
+strong storm hitting the area,typhoon
+hurricane force winds,typhoon
+tornado touched down,tornado
+twister destroyed buildings,tornado
+whirlwind in the area,tornado
+power outage in the city,power_outage
+electricity cut off,power_outage
+blackout in the neighborhood,power_outage
+no power in the building,power_outage
+aftershock after earthquake,aftershock
+tremor felt after the quake,aftershock
+building collapsed,collapsed_structure
+structure fell down,collapsed_structure
+bridge collapsed,collapsed_structure
+medical emergency at home,medical_emergency
+heart attack victim,medical_emergency
+stroke patient,medical_emergency
+person fainted,medical_emergency
+electrical accident,electricity_accident
+person electrocuted,electricity_accident
+live wire on the ground,electricity_accident
+transformer exploded,electricity_accident
+# Additional stabbing data to improve class balance
+man stabbed outside the supermarket,stabbing
+woman stabbed near the school,stabbing
+multiple stabbing victims reported downtown,stabbing
+stabbing reported on the main street,stabbing
+victim with stab wounds found in the alley,stabbing
+suspect stabbed a passerby with a knife,stabbing
+police responding to a stabbing incident,stabbing
+bystander stabbed during a fight,stabbing
+security guard stabbed in the mall,stabbing
+student stabbed on campus,stabbing
+stabbing near the bus station,stabbing
+bar fight led to stabbing,stabbing
+residential stabbing reported,stabbing
+victim says he was stabbed in the back,stabbing
+knife stabbing incident under investigation,stabbing
+paramedics treating stabbing victim,stabbing
+serious stabbing reported at the park,stabbing
+neighbor stabbed during argument,stabbing
+victim stabbed multiple times,stabbing
+person stabbed near the train station,stabbing 
